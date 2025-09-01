@@ -1,0 +1,61 @@
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Logs & temp files
+*.log
+*.tmp
+*.swp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Environment / secret files
+*.env
+*.ini
+*.cfg
+
+# Model weights, datasets, audio/video files (if large)
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.onnx
+*.mp4
+*.wav
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.zip
+*.tar
+*.gz
+
+# Node/npm (if using frontend)
+node_modules/
+package-lock.json
+
+# Streamlit cache
+.streamlit/
+
+# Build/Distribution
+dist/
+build/
+*.egg-info/
